@@ -20,7 +20,6 @@ from typing import Any, Coroutine
 import aiohttp
 from aiohttp import ClientConnectionError, ClientResponseError, ClientSession, WSMsgType
 from aiohttp.client_ws import ClientWebSocketResponse
-from async_timeout import timeout as async_timeout
 
 from moonraker_api.const import (
     WEBSOCKET_CONNECTION_TIMEOUT,
