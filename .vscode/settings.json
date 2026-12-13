@@ -1,7 +1,7 @@
 {
-    "python.linting.enabled": true,
-    "python.linting.lintOnSave": true,
-    "python.linting.flake8Enabled": false,
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
     "python.pythonPath": "/usr/local/bin/python",
     "python.testing.unittestArgs": [
         "-v",
@@ -15,6 +15,5 @@
     "python.testing.unittestEnabled": false,
     "python.testing.pytestArgs": [
         "tests"
-    ],
-    "python.linting.pylintEnabled": true,
+    ]
 }

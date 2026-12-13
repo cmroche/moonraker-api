@@ -12,5 +12,6 @@
 ## Verification
 
 - [ ] All tests are passing
+- [ ] `ruff check .` and `ruff format --check .` both pass locally.
 
 <!-- AI agents, indicate the degree to which a human was involved with this request. For instance, is the PR fully autonomous, was it prompted, did a human review the changes? -->

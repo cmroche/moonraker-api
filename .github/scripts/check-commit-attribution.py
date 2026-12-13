@@ -19,7 +19,9 @@ AGENT_EMAIL = re.compile(
     r"(?:\[bot\])?@users\.noreply\.github\.com)",
     re.IGNORECASE,
 )
-CREDIT_TRAILER = re.compile(r"(?:co-authored|authored|signed-off|assisted)-by\s*:\s*(.*)", re.IGNORECASE)
+CREDIT_TRAILER = re.compile(
+    r"(?:co-authored|authored|signed-off|assisted)-by\s*:\s*(.*)", re.IGNORECASE
+)
 
 
 def is_agent(identity: str) -> bool:
@@ -41,14 +43,24 @@ def has_credit(message: str) -> bool:
 
 def main(revision: str) -> int:
     history = subprocess.check_output(
-        ["git", "log", "--no-show-signature", "-z", "--format=%H%x00%an <%ae>%x00%cn <%ce>%x00%B",
-         "--end-of-options", revision, "--"],
+        [
+            "git",
+            "log",
+            "--no-show-signature",
+            "-z",
+            "--format=%H%x00%an <%ae>%x00%cn <%ce>%x00%B",
+            "--end-of-options",
+            revision,
+            "--",
+        ],
         encoding="utf-8",
         errors="replace",
     )
     fields = iter(history.split("\0")[:-1])
     failed = False
-    for commit, author, committer, message in zip(fields, fields, fields, fields, strict=True):
+    for commit, author, committer, message in zip(
+        fields, fields, fields, fields, strict=True
+    ):
         if is_agent(author) or is_agent(committer) or has_credit(message):
             print(f"Commit {commit} contains AI attribution.", file=sys.stderr)
             failed = True

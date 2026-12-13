@@ -26,6 +26,9 @@ async def moonraker_client():
     """Create a simple api client for testing"""
     h = Mock(name="MoonrakeListener", spec=MoonrakerListener)
     return MoonrakerClient(
-        host="127.0.0.1", port=7125, listener=h, timeout=2,
+        host="127.0.0.1",
+        port=7125,
+        listener=h,
+        timeout=2,
         loop=asyncio.get_running_loop(),
     )

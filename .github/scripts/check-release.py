@@ -7,9 +7,7 @@ import subprocess
 
 
 ref = os.environ["GITHUB_REF"]
-match = re.fullmatch(
-    r"refs/tags/v((?:0|[1-9][0-9]*)(?:\.(?:0|[1-9][0-9]*)){2})", ref
-)
+match = re.fullmatch(r"refs/tags/v((?:0|[1-9][0-9]*)(?:\.(?:0|[1-9][0-9]*)){2})", ref)
 if match is None:
     raise SystemExit("Publishing requires a stable vMAJOR.MINOR.PATCH tag")
 

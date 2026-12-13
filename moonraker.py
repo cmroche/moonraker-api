@@ -29,7 +29,14 @@ async def main(args):
         return
 
     listener = WSHandler()
-    client = MoonrakerClient(host=args.host, listener=listener, port=args.port, route_prefix=args.route_prefix, ssl=args.ssl, api_key=args.api_key)
+    client = MoonrakerClient(
+        host=args.host,
+        listener=listener,
+        port=args.port,
+        route_prefix=args.route_prefix,
+        ssl=args.ssl,
+        api_key=args.api_key,
+    )
     await client.connect()
 
     if args.reset:
