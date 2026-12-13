@@ -69,6 +69,9 @@ use `feat!:` or a `BREAKING CHANGE:` footer. Pull requests should describe the
 behavioral change, include linked issues when available, and note test commands
 run locally. For API changes, update `README.md` examples and add coverage.
 
+- When opening a pull request, use the repository's PR template (`.github/PULL_REQUEST_TEMPLATE.md`). NEVER REMOVE ANYTHING from the template.
+- Do not remove checkboxes that are not checked — leave all unchecked checkboxes in place so reviewers can see which options were not selected.
+
 ## Security & Configuration Tips
 
 Do not commit API keys, printer hostnames, or local virtual environments. Use
