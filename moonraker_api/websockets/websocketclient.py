@@ -264,6 +264,7 @@ class WebsocketClient:
         Args:
             conn_event (Event): This event is set once the connection is complete
         """
+
         async def set_exception(exception: BaseException) -> None:
             """Sets an exception received by the run loop"""
             if not conn_event.done():

@@ -33,12 +33,14 @@ Match CI coverage output when needed:
 pytest --cov-report=xml --cov=moonraker_api tests/
 ```
 
-Run CI-style lint checks:
+Run the same lint and formatting checks as CI:
 
 ```bash
-flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
-flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
+ruff check .
+ruff format --check .
 ```
+
+To apply formatting, run `ruff format .`.
 
 Install Node dependencies only for release tooling: `npm ci` requires Node 24+.
 
