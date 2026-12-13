@@ -6,13 +6,14 @@ about: Report a problem with moonraker-api.
 <!-- Search existing issues before submitting a bug report. -->
 <!-- Redact Moonraker API keys, credentials, printer hostnames/IP addresses, and other private data from logs and captures. -->
 
-## Expected behavior
+## Summary
 
-<!-- What should happen, or what capability would you like added? -->
+<!-- Provide a clear description of the problematic behaviour. Issues written by AI that are difficult to understand or overly verbose may be closed without review. -->
 
-## Actual behavior
+### Checklist
 
-<!-- What happens instead? Include relevant errors. -->
+- [ ] I have searched existing issues to ensure the bug has not already been reported.
+- [ ] I have redacted Moonraker API keys, credentials, printer hostnames/IP addresses, and other private data from logs and captures.
 
 ## Steps to reproduce
 

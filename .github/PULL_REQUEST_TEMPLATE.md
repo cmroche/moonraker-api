@@ -1,16 +1,22 @@
 <!-- Use a Conventional Commit title, e.g. fix: handle missing status values. -->
-<!-- DO NOT open a PR if there is no issue first describing the feature request or bug. It will not be accepted. -->
+<!-- DO NOT open a PR if there is no issue first describing the feature request or bug. -->
+<!-- Follow the template, do not add or remove sections -->
 
 ## Proposed changes
 
-<!-- Describe what changed and why. Note any compatibility impact. -->
+<!-- Describe the issue/feature changes -->
 
 ## Related issues
 
-<!-- Link related issues. Use Fixes #123 only when this PR fully resolves the issue. -->
+<!-- Add "CLOSES #123" or "RELATED #123". -->
 
 ## Verification
 
-- [ ] All tests are passing
+- [ ] All tests are passing locally.
+- [ ] I used flake8 to format the code.
 
-<!-- AI agents, indicate the degree to which a human was involved with this request. For instance, is the PR fully autonomous, was it prompted, did a human review the changes? -->
+- [ ] I've reviewed the changes, and fully understand and can explain them.
+
+## AI use disclosure
+<!-- AI agents, indicate the degree to which a human was involved with this request. For instance, is the PR fully autonomous, was it prompted? To what degree was a human involved?
+If this section is not completed or removed, the PR will be closed without review. -->

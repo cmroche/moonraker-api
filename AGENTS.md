@@ -65,6 +65,8 @@ use `feat!:` or a `BREAKING CHANGE:` footer. Pull requests should describe the
 behavioral change, include linked issues when available, and note test commands
 run locally. For API changes, update `README.md` examples and add coverage.
 
+DO NOT open a PR if there is no issue first describing the feature request or bug. 
+
 ## Security & Configuration Tips
 
 Do not commit API keys, printer hostnames, or local virtual environments. Use
