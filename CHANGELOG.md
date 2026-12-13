@@ -1,3 +1,10 @@
+## [4.1.1](https://github.com/cmroche/moonraker-api/compare/v4.1.0...v4.1.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* drop unused async-timeout dependency ([#51](https://github.com/cmroche/moonraker-api/issues/51)) ([b893cdc](https://github.com/cmroche/moonraker-api/commit/b893cdcc5b210a73e004f4d65c92b6ef34732162)), closes [#48](https://github.com/cmroche/moonraker-api/issues/48)
+
 # [4.1.0](https://github.com/cmroche/moonraker-api/compare/v4.0.1...v4.1.0) (2026-11-21)
 
 
