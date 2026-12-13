@@ -12,7 +12,7 @@
 
 ## Verification
 
-- [ ] All tests are passing
+- [ ] All tests are passing locally
 - [ ] `ruff check .` and `ruff format --check .` both pass locally.
 
 - [ ] I've reviewed the changes, and fully understand and can explain them.
