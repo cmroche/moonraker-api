@@ -11,9 +11,9 @@ Moonraker API is an async Python client for the Moonraker WebSocket API. The pub
 
 ## Pull Requests
 
-- When opening a pull request, use the repository's PR template (`.github/PULL_REQUEST_TEMPLATE.md`). NEVER REMOVE ANYTHING from the template.
-- Do not remove checkboxes that are not checked — leave all unchecked checkboxes in place so reviewers can see which options were not selected.
-- Open an issue describing the change before submitting a PR. Describe the behavior change, link related issues, and list the test commands run.
+- Use `.github/PULL_REQUEST_TEMPLATE.md` as written. Do not edit the template file or add, remove, or rewrite its sections, comments, or checklist items in the PR description.
+- In the `Verification` section, only mark existing checkboxes that apply. Do not add lines, and leave all unchecked items in place.
+- Open an issue describing the change before submitting a PR. Describe the change and list the test commands run under `Proposed changes`; link related issues under `Related issues`.
 - Call out backward-incompatible changes and explain how users should migrate. Use `feat!:` or a `BREAKING CHANGE:` footer as appropriate.
 
 ## Code Review
