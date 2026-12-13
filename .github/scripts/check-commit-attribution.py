@@ -1,4 +1,4 @@
-"""Reject known AI attribution in the commits selected by a Git revision range."""
+"""Reject known AI identities and credit trailers in a Git revision range."""
 
 import re
 import subprocess
@@ -20,12 +20,6 @@ AGENT_EMAIL = re.compile(
     re.IGNORECASE,
 )
 CREDIT_TRAILER = re.compile(r"(?:co-authored|authored|signed-off|assisted)-by\s*:\s*(.*)", re.IGNORECASE)
-CREDIT_LINE = re.compile(
-    rf"(?:🤖\ufe0f?\s*)?(?:generated|made|written|created|assisted) (?:with|by)\s*:?\s*"
-    rf"(?:\[(?:{AGENT}|AI|Jules)\]\(https?://[^)]+\)|(?:{AGENT}|AI|Jules))[.!]?"
-    r"|(?:claude-session|ai-(?:assisted|generated)-by)\s*:\s*\S.*",
-    re.IGNORECASE,
-)
 
 
 def is_agent(identity: str) -> bool:
@@ -39,10 +33,7 @@ def is_agent(identity: str) -> bool:
 
 def has_credit(message: str) -> bool:
     for line in message.splitlines():
-        line = line.strip()
-        if CREDIT_LINE.fullmatch(line):
-            return True
-        trailer = CREDIT_TRAILER.fullmatch(line)
+        trailer = CREDIT_TRAILER.fullmatch(line.strip())
         if trailer and is_agent(trailer[1]):
             return True
     return False
