@@ -4,6 +4,7 @@
 #
 # This file may be distributed under the terms of the GNU GPLv3 license
 """Awaitable tasks."""
+
 from __future__ import annotations
 
 import asyncio

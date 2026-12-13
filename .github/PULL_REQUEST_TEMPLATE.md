@@ -12,8 +12,8 @@
 
 ## Verification
 
-- [ ] All tests are passing locally.
-- [ ] I used flake8 to format the code.
+- [ ] All tests are passing
+- [ ] `ruff check .` and `ruff format --check .` both pass locally.
 
 - [ ] I've reviewed the changes, and fully understand and can explain them.
 
