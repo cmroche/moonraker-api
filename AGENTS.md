@@ -59,6 +59,8 @@ Moonraker services in `tests/common.py` over live network calls.
 
 ## Commit & Pull Request Guidelines
 
+Only humans author code, not tools. No commits may attribute AI agents.
+
 This project uses semantic-release with the Angular conventional commit preset.
 Use commit types such as `feat:`, `fix:`, `deps:`, and `chore:`; breaking changes
 use `feat!:` or a `BREAKING CHANGE:` footer. Pull requests should describe the
