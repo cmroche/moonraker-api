@@ -71,6 +71,9 @@ run locally. For API changes, update `README.md` examples and add coverage.
 
 DO NOT open a PR if there is no issue first describing the feature request or bug. 
 
+- When opening a pull request, use the repository's PR template (`.github/PULL_REQUEST_TEMPLATE.md`). NEVER REMOVE ANYTHING from the template.
+- Do not remove checkboxes that are not checked — leave all unchecked checkboxes in place so reviewers can see which options were not selected.
+
 ## Security & Configuration Tips
 
 Do not commit API keys, printer hostnames, or local virtual environments. Use
