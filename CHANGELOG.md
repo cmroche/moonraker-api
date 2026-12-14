@@ -1,3 +1,10 @@
+## [4.1.2](https://github.com/cmroche/moonraker-api/compare/v4.1.1...v4.1.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* handle simultaneous WebSocket loop completion ([#58](https://github.com/cmroche/moonraker-api/issues/58)) ([d9d6eae](https://github.com/cmroche/moonraker-api/commit/d9d6eae2cf08d29d26b0b5ea4f0ce500c5c64aef))
+
 ## [4.1.1](https://github.com/cmroche/moonraker-api/compare/v4.1.0...v4.1.1) (2026-12-13)
 
 
