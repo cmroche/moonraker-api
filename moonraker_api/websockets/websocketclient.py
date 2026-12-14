@@ -305,9 +305,7 @@ class WebsocketClient:
                     for task in unfinished:
                         task.cancel()
 
-                    # Raise exceptions
-                    (future,) = done
-                    future.result()
+                    await asyncio.gather(*done)
 
             except ClientResponseError as error:
                 _LOGGER.warning("Websocket request error: %s", error)
