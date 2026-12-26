@@ -3,4 +3,4 @@ pytest
 pytest-asyncio
 pytest-aiohttp
 pytest-cov
-ruff==0.17.7
+ruff==0.17.8
